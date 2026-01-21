@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <link rel="manifest" href="/manifest.json">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Google</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: white;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        img {
+            width: 200px;
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 400px;
+            padding: 12px;
+            border-radius: 24px;
+            border: 1px solid #dcdcdc;
+            font-size: 16px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            background: #f8f9fa;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #e8e8e8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png" alt="logo">
+        <br>
+        <input type="text" placeholder="Rechercher sur Mon Google">
+        <br>
+        <button>Recherche</button>
+    </div>
+
+    <!-- Service Worker -->
+    <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("/service-worker.js")
+        .then(() => console.log("Service Worker OK"))
+        .catch(e => console.log("Service Worker erreur", e));
+    }
+    </script>
+
+</body>
+</html>

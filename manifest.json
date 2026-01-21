@@ -1,0 +1,11 @@
+{
+  "name": "Mon Google",
+  "short_name": "MonGoogle",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff"
+}
+
+
+
